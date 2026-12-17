@@ -1,5 +1,9 @@
 # LAMMPSdeformer
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23163145-blue.svg)](https://doi.org/10.5281/zenodo.23163145)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Build LAMMPS input scripts for molecular dynamics deformation and temperature-profile simulations through a GUI.
 You draw strain or temperature profiles over time on an interactive graph, configure your systems, outputs, and cluster submission.
 The tool generates a complete simulation package with restart support (LAMMPS scripts, run scripts, SLURM job).
